@@ -1,4 +1,5 @@
 #BAGAS EKA SAPUTRA 243107030034 2D
+#PRAKTIKUM PEMROGRAMAN BERBASIS OBJEK
 
 import game.Image.change
 print(game.Image.change.FuncC())
